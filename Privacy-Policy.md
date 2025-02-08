@@ -1,5 +1,3 @@
-Privacy Policy
-
 Effective Date: 2025/02/08
 
 Your privacy is important to us. This Privacy Policy explains how we handle information and the measures we take to protect your personal information while using the Tempus app ("the App").
