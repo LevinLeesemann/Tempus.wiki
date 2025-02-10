@@ -3,8 +3,8 @@ We’re here to help! If you have any questions, encounter issues, or have sugge
 Contact Information
 For support inquiries, you can contact us through the following methods:
 
-* 📧 Email: noreply.lvnlx@gmail.com
-* 🚩 GitHub: If you have a GitHub account you can simply create an issue on this repository
+* ✉️ Email: noreply.lvnlx@gmail.com
+* 👨🏻‍💻 GitHub: If you have a GitHub account you can simply create an issue on this repository
 
 Frequently Asked Questions (FAQ)
 1. Does Tempus collect any data?
