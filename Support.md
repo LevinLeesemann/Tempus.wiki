@@ -1,12 +1,12 @@
 We’re here to help! If you have any questions, encounter issues, or have suggestions for improving Tempus, feel free to reach out to us.
 
-Contact Information
+## Contact Information
 For support inquiries, you can contact us through the following methods:
 
 * ✉️ Email: noreply.lvnlx@gmail.com
 * 👨🏻‍💻 GitHub: If you have a GitHub account you can simply create an issue on this repository
 
-Frequently Asked Questions (FAQ)
+## Frequently Asked Questions (FAQ)
 1. Does Tempus collect any data?
 No, Tempus does not collect, store, or share any personal data. It functions entirely offline. See the privacy policy for details.
 
