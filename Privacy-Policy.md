@@ -1,6 +1,6 @@
 # Starting from version 1.1.0
 
-## Effective Date: TBD
+## Effective Date: 2025/02/16
 
 Your privacy is important to us. This Privacy Policy explains how we handle information and the measures we take to protect your personal information while using the Tempus app ("the App").
 
